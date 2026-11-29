@@ -20,6 +20,9 @@ class Settings(BaseSettings):
         alias="ALLOWED_ORIGINS",
     )
 
+    spatial_core_url: str = Field(default="", alias="SPATIAL_CORE_URL")
+    spatial_core_token: str = Field(default="", alias="SPATIAL_CORE_TOKEN")
+
     influx_url: str = Field(default="http://localhost:8086", alias="INFLUX_URL")
     influx_token: str = Field(default="", alias="INFLUX_TOKEN")
     influx_org: str = Field(default="buildopt", alias="INFLUX_ORG")

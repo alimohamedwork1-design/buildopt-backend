@@ -38,6 +38,7 @@ from app.api import (
     review,
     savings,
     semantic,
+    spatial_core,
     sessions,
     site,
     telemetry,
@@ -156,6 +157,7 @@ app.include_router(evidence_copilot.router, prefix=api_prefix)
 app.include_router(engineering_acceptance.router, prefix=api_prefix)
 app.include_router(engineering.router, prefix=api_prefix)
 app.include_router(energy.router, prefix=api_prefix)
+app.include_router(spatial_core.router, prefix=api_prefix)
 app.include_router(equipment.router, prefix=api_prefix)
 app.include_router(alerts.router, prefix=api_prefix)
 app.include_router(ml.router, prefix=api_prefix)
